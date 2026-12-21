@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2
+
+- Mit Instatic 1.0.0 geprüft: Das Manifest besteht die 1.0-Prüfung, Einstellungen bleiben beim Upgrade erhalten, Button und Hinweis-Fenster funktionieren auf veröffentlichten Seiten. Keine Code-Änderung nötig.
+
 ## 1.1.1
 
 - Button und Hinweis-Fenster stehen in einem eigenen Seitenbereich (`<aside aria-label="WhatsApp-Kontakt">`). Damit meldet axe keinen Inhalt außerhalb von Landmarks mehr (Best Practice „region“).
